@@ -1,6 +1,6 @@
 cask "forgeterm" do
-  version "0.28.1"
-  sha256 "ab592e1026644db08212d9e0de44ca613a2b48c08e417bb0e74f985c601665a3"
+  version "0.29.0"
+  sha256 "46becb3c66f6ca117d9a14091fb95e4bd366cc4e0ef0fba976f6625bcb8b9c5e"
 
   url "https://github.com/ncamaa/forgeterm/releases/download/v#{version}/ForgeTerm-Mac-#{version}.dmg"
   name "ForgeTerm"
